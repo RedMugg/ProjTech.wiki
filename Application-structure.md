@@ -13,8 +13,12 @@ This is the code that imports the photo's
 <img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/instaCode.png" width="100%">
 <br>
 <br>
-And this is were the data gets dropped (The template)
+And this is where the data gets dropped (The template)
 <br>
 <img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/templateCode.png" width="100%">
+
+The rendered result:
+<br>
+<img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/darboard.png" width="300px"
 
 Joe

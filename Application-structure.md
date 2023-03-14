@@ -1,3 +1,4 @@
-```async function onhome(req, res){
+```
+async function onhome(req, res){
         res.render('list', {data: instaPhotos})
     }

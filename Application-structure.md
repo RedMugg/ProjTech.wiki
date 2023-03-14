@@ -24,6 +24,6 @@ This is the code that imports the photo's
 
     return(instaPhotos);
 }
-insta();``
+insta(); ``
 
 Joe

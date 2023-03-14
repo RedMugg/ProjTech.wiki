@@ -7,8 +7,23 @@ async function onhome(req, res){
     }
 ``
 <br>
+<br>
 This is the code that imports the photo's
 <br>
-`` joejoe``
+`` async function insta(){
+    let resp;
+    try {
+        let instaAccessToken = InstaToken;
+        resp = await axios.get('https://graph.instagram.com/me/media?fields=media_type,media_url,caption&access_token=' + (instaAccessToken));
+        resp = resp.data;
+        instaPhotos = resp.data;
+        console.log(resp);
+    } catch (e) {
+        console.log(e);
+    }
+
+    return(instaPhotos);
+}
+insta();``
 
 Joe

@@ -3,6 +3,9 @@
 ## Templating
 [EJS](https://ejs.co/)
 
+## Packaging
+[NPM](https://www.npmjs.com)
+
 ## Server
 [MongoDB](https://www.mongodb.com/)<br>
 [ExpressJs](https://expressjs.com/)<br>

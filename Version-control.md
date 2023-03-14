@@ -9,4 +9,4 @@ I commit when I have a new working feature. Of course some smaller commits will 
 I started with using the commandline but when I started to get problems with using them I began using the Visual Code git plugin.
 This plugin is easy to use and with this I don't need to install a whole new program.
 
-<img src="" width="700px"
+<img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/gitPlugin.png" width="700px"

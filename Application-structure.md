@@ -31,3 +31,12 @@ Then for the like feature I used this code to render the liked page:
     }
 `
 <br>
+<br>
+It needs a client side input:
+<br>
+<img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/clickFunction.png" width="100%">
+<br>
+
+This click function is connected to this server side function, pushing the url of the picture to the database:
+<br>
+<img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/pushUrl.png" width="100%">

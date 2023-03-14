@@ -1,6 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/RedMugg/ProjTech/wiki/concept)
-* [Target Audience](https://github.com/RedMugg/ProjTech/wiki/concept)
+* [Target Audience](https://github.com/RedMugg/ProjTech/wiki/Target-Audience)
 * [Job Stories](https://github.com/RedMugg/ProjTech/wiki/concept)
 * [Requirements](https://github.com/RedMugg/ProjTech/wiki/concept)
 * [Design & Styling](https://github.com/RedMugg/ProjTech/wiki/concept)

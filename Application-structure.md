@@ -10,20 +10,11 @@ async function onhome(req, res){
 <br>
 This is the code that imports the photo's
 <br>
-`` async function insta(){
-    let resp;
-    try {
-        let instaAccessToken = InstaToken;
-        resp = await axios.get('https://graph.instagram.com/me/media?fields=media_type,media_url,caption&access_token=' + (instaAccessToken));
-        resp = resp.data;
-        instaPhotos = resp.data;
-        console.log(resp);
-    } catch (e) {
-        console.log(e);
-    }
-
-    return(instaPhotos);
-}
-insta(); ``
+<img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/instaCode.png" width="100%">
+<br>
+<br>
+And this is were the data gets dropped (The template)
+<br>
+<img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/templateCode.png" width="100%">
 
 Joe

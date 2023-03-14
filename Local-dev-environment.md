@@ -11,3 +11,6 @@ The Electron Color theme is very nice to the eye and doens't overwhelm me at all
 <br>
 The Material icon theme is very handy for the files because with this theme the icons are displayed as the file type.
 <img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/materialTheme.png" width="600">
+
+## Do you use any specific extensions that you find handy?
+I don't use any other extension in Visual code.

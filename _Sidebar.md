@@ -3,8 +3,7 @@
 * [Target Audience](https://github.com/RedMugg/ProjTech/wiki/Target-Audience)
 * [Job Stories](https://github.com/RedMugg/ProjTech/wiki/Job-Stories)
 * [Requirements](https://github.com/RedMugg/ProjTech/wiki/Requirements)
-* [Design & Styling](https://github.com/RedMugg/ProjTech/wiki/concept)
-* [Interface](https://github.com/RedMugg/ProjTech/wiki/concept)
+* [Interface](https://github.com/RedMugg/ProjTech/wiki/Interface)
 
 ## Configuration
 * [Version Control](https://github.com/RedMugg/ProjTech/wiki/concept)

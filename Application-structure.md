@@ -19,6 +19,6 @@ And this is where the data gets dropped (The template)
 
 The rendered result:
 <br>
-<img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/darboard.png" width="300px"
+<img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/darboard.png" width="300px">
 
 Joe

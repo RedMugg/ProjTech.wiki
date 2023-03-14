@@ -21,4 +21,11 @@ The rendered result:
 <br>
 <img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/darboard.png" width="300px">
 
-Joe
+Then for the like feature I used this code to render the liked page:
+`
+    async function onLikesDetail(req, res){
+        const findResult = await col.find({}).toArray();
+        console.log(findResult);
+        res.render('likesDetail', {data: findResult})
+    }
+`

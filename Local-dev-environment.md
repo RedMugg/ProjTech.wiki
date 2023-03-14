@@ -8,5 +8,6 @@ I don't use any special fonts, just the basic one.
 For theme however i use the Electron Color Theme and the Material Icon theme.
 The Electron Color theme is very nice to the eye and doens't overwhelm me at all so that is why I chose that one.
 <img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/visualScreen.png" width="700">
+<br>
 The Material icon theme is very handy for the files because with this theme the icons are displayed as the file type.
 <img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/materialTheme.png" width="600">

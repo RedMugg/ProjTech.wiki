@@ -5,7 +5,7 @@ I used the Instagram Basic Display API to get the posts from a specific user and
 
 ## How does it work?
 The api gives some values like 'media_url', 'media_type', 'caption' and 'id'.
-These are then put into the template i made and explained before.
 <br>
 <img src="https://github.com/RedMugg/ProjTech/blob/main/assets/images/array.png" width="500px">
 <br>
+These are then put into the template i made and explained before.

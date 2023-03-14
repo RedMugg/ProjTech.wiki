@@ -25,6 +25,6 @@ async function insta(){
 
     return(instaPhotos);
 }
-insta();`
+insta(); `
 
 Joe

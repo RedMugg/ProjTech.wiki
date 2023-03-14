@@ -1,4 +1,6 @@
+# Application Structure
 
+## How does the client / server flow work in your application?
 This code renders the list of photo's that has been imported through the Instagram API
 <br>
 ``

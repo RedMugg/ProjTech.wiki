@@ -5,7 +5,7 @@ I used the Instagram Basic Display API to get the posts from a specific user and
 The API was pretty easy to implement as the documentation/starter guides were very easy to follow.
 I had some small problems in the beginning where my 'curl' wasn't handled correctly but i found out that was because of the arrangement of the url itself. So after i found out i didn't have any problems anymore.
 
-## Uses
+## Uses of the Instagram Basic Display API
 The Instagram Basic Display API is commonly used for getting:
 - `Instagram Authentication Tokens`
 - `Users Profile`

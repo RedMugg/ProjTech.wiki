@@ -22,5 +22,3 @@ The API gives you an array of objects, based off your posts, together with their
 <br>
 These values are then put in a looping template used on my website where I save those values in their designated element within the HTML.
 So caption goes into the Caption element, media_url goes in the src of the img element etc.
-
-These are then put into the template i made and explained before.

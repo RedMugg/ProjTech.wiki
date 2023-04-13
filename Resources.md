@@ -12,7 +12,7 @@
 [NodeJs](https://nodejs.org/en/)
 
 ## Info
-[Progressive Enhancement](https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/)
+[Progressive Enhancement](https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/)<br>
 [Instagram Basic Display API](https://developers.facebook.com/docs/instagram-basic-display-api/)
 
 ## Help

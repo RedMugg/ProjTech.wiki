@@ -11,5 +11,9 @@
 [ExpressJs](https://expressjs.com/)<br>
 [NodeJs](https://nodejs.org/en/)
 
+## Info
+[Progressive Enhancement](https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/)
+[Instagram Basic Display API](https://developers.facebook.com/docs/instagram-basic-display-api/)
+
 ## Help
 [Stackoverflow](https://stackoverflow.com/)

@@ -6,6 +6,7 @@ The API was pretty easy to implement as the documentation/starter guides were ve
 I had some small problems in the beginning where my 'curl' wasn't handled correctly but i found out that was because of the arrangement of the url itself. So after i found out i didn't have any problems anymore.
 
 ## Uses of the Instagram Basic Display API
+This API is only provides read-access to basic data.
 The Instagram Basic Display API is commonly used for getting:
 - `Instagram Authentication Tokens`
 - `Users Profile`
